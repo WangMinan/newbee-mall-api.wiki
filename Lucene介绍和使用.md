@@ -1,4 +1,4 @@
-# <center> Lucene介绍和使用 </center>
+# <center>Lucene介绍和使用</center>
 
 
 
